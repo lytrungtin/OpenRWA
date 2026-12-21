@@ -8,6 +8,7 @@ import Nav from '@/components/Nav';
 import SkipLink from '@/components/SkipLink';
 import { ModeBanner } from '@/components/ModeBanner';
 import Footer from '@/components/Footer';
+import ServiceWorkerRegister from '@/components/ServiceWorkerRegister';
 import '@/styles/globals.css';
 
 // Inherited by any route that does not set its own. `robots` is repeated per
@@ -19,6 +20,12 @@ export const metadata: Metadata = {
   description: 'Institutional infrastructure for tokenized industrial-metal reserves. In development — no tokens are offered or sold.',
   ...(siteUrl() ? { metadataBase: new URL(siteUrl()!) } : {}),
   robots: robotsFor(''),
+  themeColor: '#0E1116',
+  appleWebApp: { capable: true, statusBarStyle: 'black-translucent', title: 'OpenRWA' },
+  icons: {
+    icon: '/icon-192.png',
+    apple: '/apple-touch-icon.png',
+  },
 };
 
 export function generateStaticParams() {
@@ -47,6 +54,7 @@ export default async function LocaleLayout({
           <Nav />
           <main id="main-content">{children}</main>
           <Footer />
+          <ServiceWorkerRegister />
         </NextIntlClientProvider>
       </body>
     </html>

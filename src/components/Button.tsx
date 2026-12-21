@@ -8,9 +8,31 @@ const styles: Record<Variant, string> = {
   outline: 'bg-transparent text-copper border border-copper hover:bg-copper/10',
 };
 
-export function Button({ href, children, variant = 'primary' }: { href: string; children: ReactNode; variant?: Variant }) {
+/**
+ * `external` renders a plain anchor that opens in a new tab (GitHub, docs).
+ * Internal routes keep the locale-aware Link.
+ */
+export function Button({
+  href,
+  children,
+  variant = 'primary',
+  external = false,
+}: {
+  href: string;
+  children: ReactNode;
+  variant?: Variant;
+  external?: boolean;
+}) {
+  const className = `inline-flex items-center justify-center rounded-lg px-5 py-2.5 text-sm font-medium transition ${styles[variant]}`;
+  if (external) {
+    return (
+      <a href={href} className={className} target="_blank" rel="noopener noreferrer">
+        {children}
+      </a>
+    );
+  }
   return (
-    <Link href={href} className={`inline-flex items-center justify-center rounded-lg px-5 py-2.5 text-sm font-medium transition ${styles[variant]}`}>
+    <Link href={href} className={className}>
       {children}
     </Link>
   );
