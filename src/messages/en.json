@@ -44,7 +44,7 @@
     "antiFraud": "Anti-Fraud & Anti-Impersonation",
     "officialChannels": "Official Channels",
     "portal": "Participant portal",
-    "install": "Install"
+    "install": "Install app"
   },
   "notice": {
     "provisionalLabel": "Provisional information",
@@ -69,7 +69,7 @@
       "model": "Explore the Proposed Model",
       "programs": "View Industrial Metal Programs",
       "enterprise": "Request Enterprise Information",
-      "install": "Install OpenRWA"
+      "install": "Install app"
     },
     "trust": [
       "Industrial Asset Verification Framework",

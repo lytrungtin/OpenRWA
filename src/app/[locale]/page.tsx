@@ -1,6 +1,7 @@
 import { useTranslations } from 'next-intl';
 import { Link } from '@/i18n/routing';
 import { Button } from '@/components/Button';
+import InstallPwaButton from '@/components/InstallPwaButton';
 import { Disclosure } from '@/components/Disclosure';
 import { Section, Card, CardGrid } from '@/components/Section';
 import { StatusTag } from '@/components/StatusTag';
@@ -40,9 +41,7 @@ export default function Home() {
           <Button href="/waitlist" variant="primary">
             {t('cta.primary')}
           </Button>
-          <Button href="https://github.com/lytrungtin/OpenRWA#quick-start" variant="outline" external>
-            {t('cta.install')}
-          </Button>
+          <InstallPwaButton variant="hero" />
           <Button href="/how-it-works" variant="ghost">
             {t('cta.model')}
           </Button>

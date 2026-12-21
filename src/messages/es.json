@@ -44,7 +44,7 @@
     "antiFraud": "Antifraude y antisuplantación",
     "officialChannels": "Canales oficiales",
     "portal": "Portal",
-    "install": "Instalar"
+    "install": "Instalar app"
   },
   "notice": {
     "provisionalLabel": "Información provisional",
@@ -69,7 +69,7 @@
       "model": "Explorar el modelo propuesto",
       "programs": "Ver programas de metales",
       "enterprise": "Solicitar información empresarial",
-      "install": "Instalar OpenRWA"
+      "install": "Instalar app"
     },
     "trust": [
       "Marco de verificación de activos industriales",

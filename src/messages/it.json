@@ -44,7 +44,7 @@
     "antiFraud": "Antifrode e anti-impersonificazione",
     "officialChannels": "Canali ufficiali",
     "portal": "Portale",
-    "install": "Installa"
+    "install": "Installa app"
   },
   "notice": {
     "provisionalLabel": "Informazioni provvisorie",
@@ -69,7 +69,7 @@
       "model": "Esplora il modello proposto",
       "programs": "Vedi i programmi sui metalli",
       "enterprise": "Richiedi informazioni per le imprese",
-      "install": "Installa OpenRWA"
+      "install": "Installa app"
     },
     "trust": [
       "Quadro di verifica degli attivi industriali",
