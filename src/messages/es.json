@@ -43,7 +43,8 @@
     "restricted": "Jurisdicciones restringidas",
     "antiFraud": "Antifraude y antisuplantación",
     "officialChannels": "Canales oficiales",
-    "portal": "Portal"
+    "portal": "Portal",
+    "install": "Instalar"
   },
   "notice": {
     "provisionalLabel": "Información provisional",
@@ -67,7 +68,8 @@
       "primary": "Unirse a la lista del proyecto",
       "model": "Explorar el modelo propuesto",
       "programs": "Ver programas de metales",
-      "enterprise": "Solicitar información empresarial"
+      "enterprise": "Solicitar información empresarial",
+      "install": "Instalar OpenRWA"
     },
     "trust": [
       "Marco de verificación de activos industriales",

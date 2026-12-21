@@ -40,6 +40,9 @@ export default function Home() {
           <Button href="/waitlist" variant="primary">
             {t('cta.primary')}
           </Button>
+          <Button href="https://github.com/lytrungtin/OpenRWA#quick-start" variant="outline" external>
+            {t('cta.install')}
+          </Button>
           <Button href="/how-it-works" variant="ghost">
             {t('cta.model')}
           </Button>

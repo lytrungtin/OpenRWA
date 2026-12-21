@@ -43,7 +43,8 @@
     "restricted": "Giurisdizioni soggette a restrizioni",
     "antiFraud": "Antifrode e anti-impersonificazione",
     "officialChannels": "Canali ufficiali",
-    "portal": "Portale"
+    "portal": "Portale",
+    "install": "Installa"
   },
   "notice": {
     "provisionalLabel": "Informazioni provvisorie",
@@ -67,7 +68,8 @@
       "primary": "Iscriviti alla lista del progetto",
       "model": "Esplora il modello proposto",
       "programs": "Vedi i programmi sui metalli",
-      "enterprise": "Richiedi informazioni per le imprese"
+      "enterprise": "Richiedi informazioni per le imprese",
+      "install": "Installa OpenRWA"
     },
     "trust": [
       "Quadro di verifica degli attivi industriali",

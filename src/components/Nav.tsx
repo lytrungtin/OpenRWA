@@ -59,6 +59,14 @@ export default function Nav() {
 
         <div className="flex shrink-0 items-center gap-3">
           <LocaleSwitcher />
+          <a
+            href="https://github.com/lytrungtin/OpenRWA#quick-start"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hidden rounded-lg border border-copper px-3 py-2 text-sm text-copper hover:bg-copper/10 lg:inline-block"
+          >
+            {t('install')}
+          </a>
           <Link
             href="/portal"
             className="hidden rounded-lg px-3 py-2 text-sm text-text2 hover:text-text lg:inline-block"
@@ -99,6 +107,14 @@ export default function Nav() {
           <Link href="/portal" className="mt-3 block py-2 text-sm text-text2">
             {t('portal')}
           </Link>
+          <a
+            href="https://github.com/lytrungtin/OpenRWA#quick-start"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-2 inline-block rounded-lg border border-copper px-4 py-2 text-sm font-medium text-copper"
+          >
+            {t('install')}
+          </a>
           <Link
             href="/waitlist"
             className="mt-2 inline-block rounded-lg bg-copperDeep px-4 py-2 text-sm font-medium text-white"

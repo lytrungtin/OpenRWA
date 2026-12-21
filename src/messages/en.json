@@ -43,7 +43,8 @@
     "restricted": "Restricted Jurisdictions",
     "antiFraud": "Anti-Fraud & Anti-Impersonation",
     "officialChannels": "Official Channels",
-    "portal": "Participant portal"
+    "portal": "Participant portal",
+    "install": "Install"
   },
   "notice": {
     "provisionalLabel": "Provisional information",
@@ -67,7 +68,8 @@
       "primary": "Join the Project Waitlist",
       "model": "Explore the Proposed Model",
       "programs": "View Industrial Metal Programs",
-      "enterprise": "Request Enterprise Information"
+      "enterprise": "Request Enterprise Information",
+      "install": "Install OpenRWA"
     },
     "trust": [
       "Industrial Asset Verification Framework",
